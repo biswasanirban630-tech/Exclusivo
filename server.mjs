@@ -1,13 +1,16 @@
 import http from 'node:http';
 import fs from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import healthHandler from '../api/health.js';
-import gamesHandler from '../api/games.js';
-import ratingsHandler from '../api/ratings.js';
+import healthHandler from './api/health.js';
+import gamesHandler from './api/games.js';
+import ratingsHandler from './api/ratings.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PUBLIC_DIR = path.normalize(path.join(__dirname, '..', 'public'));
+const PUBLIC_DIR = existsSync(path.join(__dirname, 'public'))
+  ? path.normalize(path.join(__dirname, 'public'))
+  : path.normalize(path.join(process.cwd(), 'public'));
 const PORT = Number(process.env.PORT) || 4173;
 
 const MIME_TYPES = {
@@ -24,6 +27,9 @@ const MIME_TYPES = {
 };
 
 function enhanceResponse(res) {
+  if (typeof res.status === 'function' && typeof res.json === 'function') {
+    return res;
+  }
   let statusCode = 200;
   res.status = (code) => {
     statusCode = code;
@@ -39,9 +45,9 @@ function enhanceResponse(res) {
   return res;
 }
 
-const server = http.createServer(async (req, res) => {
+export default async function handler(req, res) {
   try {
-    const reqUrl = new URL(req.url || '/', `http://localhost:${PORT}`);
+    const reqUrl = new URL(req.url || '/', `http://${req.headers?.host || 'localhost'}`);
     const pathname = reqUrl.pathname;
 
     if (pathname === '/api/health') {
@@ -79,8 +85,11 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Not Found');
   }
-});
+}
 
-server.listen(PORT, '127.0.0.1', () => {
-  console.log(`Gaming Exclusive Tracker running at http://127.0.0.1:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  const server = http.createServer(handler);
+  server.listen(PORT, '127.0.0.1', () => {
+    console.log(`Gaming Exclusive Tracker running at http://127.0.0.1:${PORT}`);
+  });
+}

@@ -32,7 +32,7 @@ export function renderGameCard(game, state) {
   return `
     <article class="game-card platform-${escapeHtml(game.primaryPlatform)}" data-game-id="${escapeHtml(game.id)}" tabindex="0" aria-label="${escapeHtml(game.title)}">
       <div class="game-cover-wrap">
-        <img src="./${escapeHtml(game.coverImage)}" alt="${escapeHtml(game.title)} cover art" loading="lazy" />
+        <img src="/${escapeHtml(game.coverImage)}" alt="${escapeHtml(game.title)} cover art" loading="lazy" />
         <div class="cover-top-bar">
           <span class="badge badge-${escapeHtml(game.primaryPlatform)}">${escapeHtml(getPlatformLabel(game.primaryPlatform))}</span>
           <div style="display:flex;gap:6px;align-items:center;">

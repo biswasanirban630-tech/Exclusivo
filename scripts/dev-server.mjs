@@ -2,11 +2,12 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import healthHandler from './api/health.js';
-import gamesHandler from './api/games.js';
-import ratingsHandler from './api/ratings.js';
+import healthHandler from '../api/health.js';
+import gamesHandler from '../api/games.js';
+import ratingsHandler from '../api/ratings.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const PUBLIC_DIR = path.normalize(path.join(__dirname, '..', 'public'));
 const PORT = Number(process.env.PORT) || 4173;
 
 const MIME_TYPES = {
@@ -57,8 +58,8 @@ const server = http.createServer(async (req, res) => {
     let relPath = decodeURIComponent(pathname);
     if (relPath === '/') relPath = '/index.html';
 
-    const resolvedPath = path.normalize(path.join(__dirname, relPath));
-    if (!resolvedPath.startsWith(__dirname)) {
+    const resolvedPath = path.normalize(path.join(PUBLIC_DIR, relPath));
+    if (!resolvedPath.startsWith(PUBLIC_DIR)) {
       res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
       res.end('Forbidden');
       return;

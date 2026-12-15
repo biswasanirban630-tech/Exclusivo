@@ -84,7 +84,7 @@ export function renderDashboardView(state) {
           </div>
         </div>
         <div class="hero-spotlight-art" style="cursor:pointer;" data-open-game="${escapeHtml(activeFeatured.id)}">
-          <img src="./${escapeHtml(activeFeatured.coverImage)}" alt="${escapeHtml(activeFeatured.title)} featured cover" />
+          <img src="/${escapeHtml(activeFeatured.coverImage)}" alt="${escapeHtml(activeFeatured.title)} featured cover" />
         </div>
       </div>
 

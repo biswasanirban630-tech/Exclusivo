@@ -2,10 +2,9 @@
   "name": "gaming-exclusive-tracker",
   "version": "1.0.0",
   "type": "module",
-  "description": "Gaming Exclusive Tracker - Ultimate Gaming Hub for Xbox Series X/S, PlayStation 5, and Nintendo Switch exclusives, pricing, subscriptions, and porting news.",
-  "main": "server.mjs",
+  "description": "Gaming Exclusive Tracker - IMDb & MocTale-inspired Gaming Hub for Xbox Series X/S, PlayStation 5, and Nintendo Switch.",
   "scripts": {
-    "start": "node server.mjs"
+    "start": "node scripts/dev-server.mjs"
   },
   "keywords": [
     "gaming",

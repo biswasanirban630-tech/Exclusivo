@@ -58,7 +58,7 @@ export function renderUpcomingView(state) {
                 (g) => `
               <article class="calendar-card">
                 <div class="calendar-thumb" style="cursor:pointer;" data-open-game="${escapeHtml(g.id)}">
-                  <img src="./${escapeHtml(g.coverImage)}" alt="${escapeHtml(g.title)}" />
+                  <img src="/${escapeHtml(g.coverImage)}" alt="${escapeHtml(g.title)}" />
                 </div>
                 <div>
                   <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px;">

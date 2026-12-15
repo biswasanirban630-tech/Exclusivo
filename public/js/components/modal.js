@@ -36,7 +36,7 @@ export function renderGameDetailModal(game, state) {
     <div class="modal-grid">
       <div>
         <div class="modal-cover">
-          <img src="./${escapeHtml(game.coverImage)}" alt="${escapeHtml(game.title)} cover" />
+          <img src="/${escapeHtml(game.coverImage)}" alt="${escapeHtml(game.title)} cover" />
         </div>
         <div style="display:grid;gap:8px;margin-top:14px;">
           <button class="btn ${inWatchlist ? 'btn-primary' : ''}" type="button" data-modal-action="watchlist" data-game-id="${escapeHtml(game.id)}">

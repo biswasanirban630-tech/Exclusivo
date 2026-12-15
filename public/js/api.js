@@ -14,10 +14,10 @@ export const VERDICT_LIST = [
 
 export async function loadTrackerData() {
   const [platformsRes, gamesRes, newsRes, ratingsRes] = await Promise.all([
-    fetch('./data/platforms.json'),
-    fetch('./data/games.json'),
-    fetch('./data/news.json'),
-    fetch('./api/ratings').catch(() => null)
+    fetch('/data/platforms.json'),
+    fetch('/data/games.json'),
+    fetch('/data/news.json'),
+    fetch('/api/ratings').catch(() => null)
   ]);
 
   if (!platformsRes.ok || !gamesRes.ok || !newsRes.ok) {
@@ -39,7 +39,7 @@ export async function loadTrackerData() {
 }
 
 export async function submitGameRating(payload) {
-  const res = await fetch('./api/ratings', {
+  const res = await fetch('/api/ratings', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload)

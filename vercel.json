@@ -1,9 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "version": 2,
-  "rewrites": [
-    { "source": "/api/health", "destination": "/api/health.js" },
-    { "source": "/api/games", "destination": "/api/games.js" },
-    { "source": "/api/ratings", "destination": "/api/ratings.js" }
-  ]
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "public/data/**"
+    }
+  }
 }

@@ -42,7 +42,7 @@ function renderGameComparison(slots, allGames) {
       render: (g) =>
         g
           ? `<div style="display:flex;gap:10px;align-items:center;">
-               <img src="./${escapeHtml(g.coverImage)}" alt="${escapeHtml(g.title)}" style="width:46px;height:62px;border-radius:6px;object-fit:cover;" />
+               <img src="/${escapeHtml(g.coverImage)}" alt="${escapeHtml(g.title)}" style="width:46px;height:62px;border-radius:6px;object-fit:cover;" />
                <div>
                  <strong style="cursor:pointer;color:var(--accent-primary);" data-open-game="${escapeHtml(g.id)}">${escapeHtml(g.title)}</strong>
                  <div style="font-size:0.75rem;color:var(--text-muted);">${escapeHtml(g.developer)}</div>

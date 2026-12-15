@@ -16,7 +16,7 @@ A modern, responsive web application built with **HTML5**, **CSS3**, **ES6+ Java
 ## Running Locally
 
 ```bash
-node server.mjs
+node scripts/dev-server.mjs
 # or: npm start
 ```
 

@@ -114,7 +114,7 @@ export function renderCommunityView(state) {
                     <td>
                       <div style="display:flex;align-items:center;gap:10px;min-width:190px;">
                         <img
-                          src="./${escapeHtml(game.coverImage)}"
+                          src="/${escapeHtml(game.coverImage)}"
                           alt="${escapeHtml(game.title)}"
                           style="width:42px;height:56px;object-fit:cover;border-radius:6px;cursor:pointer;"
                           data-open-game="${escapeHtml(game.id)}"

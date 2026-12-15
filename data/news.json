@@ -1,0 +1,172 @@
+{
+  "news": [
+    {
+      "id": "news-fh5-ps5-port",
+      "title": "Forza Horizon 5 Confirmed for PlayStation 5 Multiplatform Release",
+      "summary": "Playground Games and Xbox Game Studios officially confirmed Forza Horizon 5's expansion onto PlayStation 5 with cross-play support, marking one of Xbox's flagship franchises going multiplatform.",
+      "platform": "xbox",
+      "category": "Exclusive -> Multiplatform",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-01-30",
+      "sourceName": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/",
+      "relatedGameIds": ["forza-horizon-5"]
+    },
+    {
+      "id": "news-spiderman2-pc",
+      "title": "Marvel's Spider-Man 2 Launches on PC via Nixxes Port",
+      "summary": "Insomniac Games and Nixxes Software brought Marvel's Spider-Man 2 to PC with unlocked frame rates, ultrawide monitor support, and ray-tracing enhancements following its 2023 PS5 debut.",
+      "platform": "playstation",
+      "category": "PC & Console Ports",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-01-30",
+      "sourceName": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/",
+      "relatedGameIds": ["spider-man-2"]
+    },
+    {
+      "id": "news-indy-ps5-window",
+      "title": "Indiana Jones and the Great Circle Set for PS5 Release After Xbox Timed Window",
+      "summary": "Following its December 2024 launch on Xbox Series X/S, PC, and Game Pass, MachineGames' adventure arrives on PlayStation 5 in Spring 2025 as a confirmed timed-exclusive transition.",
+      "platform": "xbox",
+      "category": "PC & Console Ports",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2024-12-09",
+      "sourceName": "Bethesda Softworks",
+      "sourceUrl": "https://bethesda.net/",
+      "relatedGameIds": ["indiana-jones-great-circle"]
+    },
+    {
+      "id": "news-ghost-yotei-reveal",
+      "title": "Sucker Punch Unveils Ghost of Yōtei Exclusively for PlayStation 5",
+      "summary": "Set in 1603 around Mount Yōtei in Ezo (Hokkaido), Sucker Punch's follow-up to Ghost of Tsushima introduces protagonist Atsu and launches exclusively on PlayStation 5.",
+      "platform": "playstation",
+      "category": "Upcoming Announcements",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2024-09-24",
+      "sourceName": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/",
+      "relatedGameIds": ["ghost-of-yotei"]
+    },
+    {
+      "id": "news-metroid-prime-4",
+      "title": "Metroid Prime 4: Beyond Showcases Gameplay Ahead of 2025 Launch",
+      "summary": "Nintendo and Retro Studios revealed new Samus Aran gameplay on planet Viewros, confirming Metroid Prime 4: Beyond as a flagship Nintendo exclusive.",
+      "platform": "nintendo",
+      "category": "Upcoming Announcements",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2024-06-18",
+      "sourceName": "Nintendo Direct",
+      "sourceUrl": "https://www.nintendo.com/",
+      "relatedGameIds": ["metroid-prime-4-beyond"]
+    },
+    {
+      "id": "news-avowed-release",
+      "title": "Obsidian's Avowed Launches on Xbox Series X/S, PC, and Game Pass",
+      "summary": "Set in the Living Lands of Eora, Obsidian Entertainment's first-person fantasy RPG launches day-one into Xbox Game Pass Ultimate and PC Game Pass.",
+      "platform": "xbox",
+      "category": "Developer & Publisher",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-02-18",
+      "sourceName": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/",
+      "relatedGameIds": ["avowed"]
+    },
+    {
+      "id": "news-sea-of-thieves-ps5",
+      "title": "Sea of Thieves Crosses Over to PS5 and Tops PlayStation Download Charts",
+      "summary": "Rare's long-running pirate sandbox Sea of Thieves transitioned from Xbox/PC exclusivity to PlayStation 5 with full cross-progression and cross-play.",
+      "platform": "multiplatform",
+      "category": "Exclusive -> Multiplatform",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2024-05-09",
+      "sourceName": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/",
+      "relatedGameIds": ["sea-of-thieves"]
+    },
+    {
+      "id": "news-ff7-rebirth-pc",
+      "title": "Final Fantasy VII Rebirth Completes PS5 Timed Exclusivity With PC Release",
+      "summary": "Square Enix brought Final Fantasy VII Rebirth to PC with upgraded lighting, DLSS support, and customizable graphical presets after its PS5 timed-exclusive period.",
+      "platform": "playstation",
+      "category": "PC & Console Ports",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-01-23",
+      "sourceName": "Square Enix Press",
+      "sourceUrl": "https://www.square-enix-games.com/",
+      "relatedGameIds": ["ff7-rebirth"]
+    },
+    {
+      "id": "news-fable-window-update",
+      "title": "Playground Games' Fable Shifts Target Release Window",
+      "summary": "Xbox Game Studios confirmed an updated target window for Fable to give Playground Games additional polish time on its reboot of the Albion fantasy RPG.",
+      "platform": "xbox",
+      "category": "Release Date Changes",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-02-25",
+      "sourceName": "Xbox Podcast",
+      "sourceUrl": "https://news.xbox.com/",
+      "relatedGameIds": ["fable"]
+    },
+    {
+      "id": "news-pokemon-za-update",
+      "title": "Pokémon Legends: Z-A Reaffirms Lumiose City Urban Redevelopment Setting",
+      "summary": "Game Freak's next Pokémon Legends entry focuses on Lumiose City in the Kalos region and remains exclusive to Nintendo hardware.",
+      "platform": "nintendo",
+      "category": "Upcoming Announcements",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2025-02-27",
+      "sourceName": "The Pokémon Company",
+      "sourceUrl": "https://www.pokemon.com/",
+      "relatedGameIds": ["pokemon-legends-za"]
+    },
+    {
+      "id": "news-rumor-halo-multiplatform",
+      "title": "Industry Reports Speculate on Future Halo Projects Coming to PS5 and Switch 2",
+      "summary": "Unconfirmed industry commentary suggests Microsoft has evaluated bringing legacy or upcoming Halo releases to rival consoles, though Halo Studios has made no official announcement.",
+      "platform": "xbox",
+      "category": "Exclusive -> Multiplatform",
+      "verificationStatus": "Rumor / Speculation",
+      "publishedAt": "2025-01-12",
+      "sourceName": "Curated Industry Rumor Tracker",
+      "sourceUrl": "https://news.xbox.com/",
+      "relatedGameIds": ["halo-infinite"]
+    },
+    {
+      "id": "news-rumor-bloodborne-remaster",
+      "title": "Ongoing Speculation Around a PlayStation 5 / PC Bloodborne Remaster",
+      "summary": "Despite recurring community rumors and anniversary speculation, Sony Interactive Entertainment and FromSoftware have not announced a Bloodborne remaster or PC port.",
+      "platform": "playstation",
+      "category": "PC & Console Ports",
+      "verificationStatus": "Rumor / Speculation",
+      "publishedAt": "2025-02-10",
+      "sourceName": "Curated Industry Rumor Tracker",
+      "sourceUrl": "https://blog.playstation.com/",
+      "relatedGameIds": ["demons-souls"]
+    },
+    {
+      "id": "news-rumor-xbox-handheld",
+      "title": "Speculation Surrounds Partnered Xbox Handheld & Cross-Platform Catalog",
+      "summary": "Reports suggest Microsoft is exploring branded handheld hardware initiatives alongside expanded Xbox Play Anywhere support; official hardware specs remain unannounced.",
+      "platform": "xbox",
+      "category": "Developer & Publisher",
+      "verificationStatus": "Rumor / Speculation",
+      "publishedAt": "2025-03-04",
+      "sourceName": "Curated Industry Rumor Tracker",
+      "sourceUrl": "https://news.xbox.com/",
+      "relatedGameIds": ["avowed", "south-of-midnight"]
+    },
+    {
+      "id": "news-hi-fi-rush-krafton",
+      "title": "Tango Gameworks Joins Krafton While Hi-Fi RUSH Thrives Multiplatform",
+      "summary": "Following Tango Gameworks' acquisition by Krafton, the acclaimed rhythm-action hit Hi-Fi RUSH continues reaching players across Xbox, PC, and PS5.",
+      "platform": "multiplatform",
+      "category": "Developer & Publisher",
+      "verificationStatus": "Confirmed",
+      "publishedAt": "2024-08-12",
+      "sourceName": "Krafton Press",
+      "sourceUrl": "https://www.krafton.com/",
+      "relatedGameIds": ["hi-fi-rush"]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "datasetMeta": {
+    "label": "Curated Reference Snapshot",
+    "notice": "Static reference data bundled for offline-first accuracy. Prices, dates, and rumors reflect curated snapshot entries rather than live scraped store feeds.",
+    "lastUpdated": "2026-01-15"
+  },
+  "platforms": [
+    {
+      "id": "xbox",
+      "name": "Xbox Series X/S",
+      "shortName": "Xbox",
+      "manufacturer": "Microsoft Gaming",
+      "tagline": "Day-One Game Pass Ecosystem & High-Performance Console Gaming",
+      "releaseDate": "2020-11-10",
+      "accentHex": "#22c55e",
+      "brandHex": "#107c10",
+      "subscriptionService": {
+        "name": "Xbox Game Pass",
+        "tiers": [
+          {
+            "name": "Game Pass Core",
+            "monthlyUsd": 9.99,
+            "highlights": "Online console multiplayer + curated catalog of 25+ games"
+          },
+          {
+            "name": "Game Pass Standard",
+            "monthlyUsd": 14.99,
+            "highlights": "Hundreds of console games + online multiplayer (day-one releases arrive later)"
+          },
+          {
+            "name": "PC Game Pass",
+            "monthlyUsd": 11.99,
+            "highlights": "Day-one first-party titles on PC + EA Play included"
+          },
+          {
+            "name": "Game Pass Ultimate",
+            "monthlyUsd": 19.99,
+            "highlights": "Day-one first-party releases on Console, PC & Cloud + EA Play"
+          }
+        ]
+      },
+      "hardwareSummary": {
+        "seriesX": "12 TFLOPS RDNA 2 GPU, 16GB GDDR6, 1TB NVMe SSD, 4K up to 120fps",
+        "seriesS": "4 TFLOPS RDNA 2 GPU, 10GB GDDR6, 512GB/1TB SSD, 1440p up to 120fps"
+      },
+      "ecosystemStrategy": "Xbox focuses on cross-ecosystem play across Xbox Series X/S, PC, and Cloud via Game Pass, while selectively bringing select first-party titles (such as Sea of Thieves, Hi-Fi RUSH, Pentiment, and Forza Horizon 5) to PlayStation 5 and Switch.",
+      "strengths": [
+        "Day-one first-party launches on Game Pass Ultimate & PC",
+        "Quick Resume across multiple suspended titles",
+        "Smart Delivery & Xbox Play Anywhere cross-buy on supported titles",
+        "Backward compatibility spanning four Xbox generations"
+      ]
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation 5",
+      "shortName": "PS5",
+      "manufacturer": "Sony Interactive Entertainment",
+      "tagline": "Blockbuster Single-Player Craft, DualSense Haptics & PS5 Pro Fidelity",
+      "releaseDate": "2020-11-12",
+      "accentHex": "#38bdf8",
+      "brandHex": "#0070d1",
+      "subscriptionService": {
+        "name": "PlayStation Plus",
+        "tiers": [
+          {
+            "name": "PS Plus Essential",
+            "monthlyUsd": 9.99,
+            "highlights": "Online multiplayer, cloud saves, and 3 monthly downloadable games"
+          },
+          {
+            "name": "PS Plus Extra",
+            "monthlyUsd": 14.99,
+            "highlights": "Essential benefits + Game Catalog of hundreds of PS4 & PS5 titles"
+          },
+          {
+            "name": "PS Plus Premium",
+            "monthlyUsd": 17.99,
+            "highlights": "Extra benefits + Classics Catalog, game trials, and PS5 cloud streaming"
+          }
+        ]
+      },
+      "hardwareSummary": {
+        "ps5": "10.28 TFLOPS RDNA 2 GPU, 16GB GDDR6, 825GB/1TB ultra-fast SSD, DualSense haptics",
+        "ps5Pro": "Enhanced ray tracing, PSSR AI upscaling, 2TB SSD for higher frame-rate 4K modes"
+      },
+      "ecosystemStrategy": "PlayStation prioritizes marquee console-first blockbusters (Astro Bot, Demon's Souls, Ghost of Yōtei) alongside timed third-party exclusives and staggered PC releases 12–24 months after PS5 launch.",
+      "strengths": [
+        "DualSense adaptive triggers and precision haptic feedback",
+        "Critically acclaimed first-party narrative and action studios",
+        "Ultra-fast custom SSD minimizing load screens",
+        "PS5 Pro & PlayStation Spectral Super Resolution (PSSR)"
+      ]
+    },
+    {
+      "id": "nintendo",
+      "name": "Nintendo Switch",
+      "shortName": "Switch",
+      "manufacturer": "Nintendo",
+      "tagline": "True Permanent First-Party Exclusives & Seamless Hybrid Play",
+      "releaseDate": "2017-03-03",
+      "accentHex": "#fb7185",
+      "brandHex": "#e60012",
+      "subscriptionService": {
+        "name": "Nintendo Switch Online",
+        "tiers": [
+          {
+            "name": "NSO Individual",
+            "monthlyUsd": 3.99,
+            "highlights": "Online multiplayer, cloud saves, NES/SNES/Game Boy libraries, NSO exclusives like F-Zero 99"
+          },
+          {
+            "name": "NSO + Expansion Pack",
+            "annualUsd": 49.99,
+            "highlights": "Adds N64, GBA, Sega Genesis libraries + Mario Kart 8 Deluxe Booster Course Pass & Splatoon 2 Octo Expansion"
+          }
+        ]
+      },
+      "hardwareSummary": {
+        "switchOled": "Custom NVIDIA Tegra X1, 7-inch 720p OLED handheld screen, 1080p docked output, 64GB storage",
+        "hybridDesign": "Instant transition between TV dock, tabletop Kickstand, and portable handheld mode"
+      },
+      "ecosystemStrategy": "Nintendo maintains strict permanent exclusivity for its internal franchises (Mario, Zelda, Metroid, Pikmin, Xenoblade), never porting flagship titles to PC or rival consoles.",
+      "strengths": [
+        "Unmatched permanent first-party exclusive catalog",
+        "Hybrid docked + handheld versatility",
+        "Local couch multiplayer out of the box with dual Joy-Con",
+        "Strong cartridge physical preservation and family sharing"
+      ]
+    }
+  ]
+}

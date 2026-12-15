@@ -1,0 +1,3300 @@
+{
+  "games": [
+    {
+      "id": "astro-bot",
+      "title": "Astro Bot",
+      "coverImage": "assets/covers/astro-bot.jpg",
+      "shortDescription": "A joyful, tactile 3D platformer celebrating PlayStation history with ingenious DualSense mechanics across 50+ vibrant planets.",
+      "developer": "Team Asobi",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5"
+      ],
+      "releaseDate": "2024-09-06",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Standard retail & PlayStation Store",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Holiday",
+            "price": 49.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "3D Platformer",
+        "Action-Adventure"
+      ],
+      "rating": 94,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "playstation-exclusive",
+        "type": "Permanent",
+        "label": "PS5 Permanent Exclusive",
+        "note": "Built natively around the PS5 DualSense controller; exclusively available on PlayStation 5."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus catalog"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-09",
+        "releaseStatus": "Released (Post-launch challenge levels active)",
+        "preOrderAvailable": false,
+        "trailerTitle": "Astro Bot – Official Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Astro+Bot+PS5+Launch+Trailer",
+        "details": "Free post-launch speedrun and challenge levels added after launch."
+      },
+      "portingStatus": {
+        "status": "Permanent Single-Platform Exclusive",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [],
+        "details": "No PC or rival console ports announced."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "demons-souls",
+      "title": "Demon's Souls",
+      "coverImage": "assets/covers/demons-souls.jpg",
+      "shortDescription": "Bluepoint Games' ground-up PS5 remake of the genre-defining action RPG, showcasing razor-sharp combat and Boletaria's dark atmosphere.",
+      "developer": "Bluepoint Games",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5"
+      ],
+      "releaseDate": "2020-11-12",
+      "releaseYear": 2020,
+      "pricing": {
+        "currentPrice": 29.99,
+        "originalPrice": 69.99,
+        "discountPercent": 57,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Frequent PlayStation Store & retail discounts",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "2023 Sale",
+            "price": 39.89
+          },
+          {
+            "label": "Snapshot",
+            "price": 29.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Soulslike"
+      ],
+      "rating": 92,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "playstation-exclusive",
+        "type": "Permanent",
+        "label": "PS5 Permanent Exclusive",
+        "note": "Remake remains exclusive to PlayStation 5 with PS5 Pro enhancement patch."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": true,
+          "tiers": [
+            "PS Plus Extra",
+            "PS Plus Premium"
+          ],
+          "note": "Included in PS Plus Game Catalog"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2020-11",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Demon's Souls – PS5 Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Demons+Souls+PS5+Trailer",
+        "details": "Includes PS5 Pro Enhanced rendering mode."
+      },
+      "portingStatus": {
+        "status": "PS5 Exclusive",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [],
+        "details": "Remains strictly on PlayStation 5."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "gran-turismo-7",
+      "title": "Gran Turismo 7",
+      "coverImage": "assets/covers/gran-turismo-7.jpg",
+      "shortDescription": "Polyphony Digital's flagship motorsport simulator with 500+ cars, dynamic weather, PS VR2 compatibility, and GT Café progression.",
+      "developer": "Polyphony Digital",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PlayStation 4"
+      ],
+      "releaseDate": "2022-03-04",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 39.99,
+        "originalPrice": 69.99,
+        "discountPercent": 43,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "PS5 Edition discount snapshot",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "2024 Sale",
+            "price": 49.69
+          },
+          {
+            "label": "Snapshot",
+            "price": 39.99
+          }
+        ]
+      },
+      "genres": [
+        "Sim Racing",
+        "Sports"
+      ],
+      "rating": 87,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "playstation-exclusive",
+        "type": "Permanent",
+        "label": "PlayStation Exclusive",
+        "note": "Available exclusively on PlayStation consoles (PS5 & PS4)."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "My First Gran Turismo free trial available separately; full game retail/store"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2022-03",
+        "releaseStatus": "Live Service Updates",
+        "preOrderAvailable": false,
+        "trailerTitle": "Gran Turismo 7 – Feature Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Gran+Turismo+7+Trailer",
+        "details": "Continues receiving free monthly car and track updates + PS5 Pro 8K/ray-tracing modes."
+      },
+      "portingStatus": {
+        "status": "PlayStation Console Exclusive",
+        "originalPlatform": "PlayStation 5 / PS4",
+        "portedTo": [],
+        "details": "No PC port officially announced."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "ghost-of-yotei",
+      "title": "Ghost of Yōtei",
+      "coverImage": "assets/covers/ghost-of-yotei.png",
+      "shortDescription": "Sucker Punch's standalone successor to Ghost of Tsushima follows warrior Atsu in 1603 Hokkaido across untamed volcanic landscapes.",
+      "developer": "Sucker Punch Productions",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5"
+      ],
+      "releaseDate": "2025-10-02",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Standard PS5 edition MSRP",
+        "priceHistory": [
+          {
+            "label": "Announced",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Open World"
+      ],
+      "rating": null,
+      "availabilityStatus": "Coming Soon",
+      "exclusivity": {
+        "category": "playstation-exclusive",
+        "type": "Permanent",
+        "label": "PS5 Exclusive (Launch)",
+        "note": "Announced exclusively for PlayStation 5; future PC release unconfirmed."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not included at launch"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "October 2025",
+        "releaseMonth": "2025-10",
+        "releaseStatus": "Confirmed Window",
+        "preOrderAvailable": true,
+        "trailerTitle": "Ghost of Yōtei – Reveal Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Ghost+of+Yotei+PS5+Reveal+Trailer",
+        "details": "Built from the ground up for PlayStation 5 with new weapons including shamisen and firearms."
+      },
+      "portingStatus": {
+        "status": "PS5 Launch Exclusive",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [],
+        "details": "Likely PlayStation-first before any eventual PC consideration."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "zelda-totk",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "coverImage": "assets/covers/zelda-totk.jpg",
+      "shortDescription": "Explore Hyrule's vast surface, sky islands, and subterranean Depths using Ultrahand physics and limitless creative fusion.",
+      "developer": "Nintendo EPD",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2023-05-12",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Eligible for Nintendo Switch Game Vouchers",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Open World"
+      ],
+      "rating": 96,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "First-party Nintendo Switch exclusive; will never release on PC, Xbox, or PlayStation."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [
+            "NSO (Cloud Saves)"
+          ],
+          "note": "Cloud backup supported; full game purchased separately"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-05",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "The Legend of Zelda: Tears of the Kingdom – Final Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Zelda+Tears+of+the+Kingdom+Official+Trailer",
+        "details": "Flagship Switch exclusive adventure."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Strictly exclusive to Nintendo hardware."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "super-mario-wonder",
+      "title": "Super Mario Bros. Wonder",
+      "coverImage": "assets/covers/super-mario-wonder.png",
+      "shortDescription": "Wonder Flowers warp reality across the Flower Kingdom in Nintendo's most inventive 2D side-scrolling Mario adventure in years.",
+      "developer": "Nintendo EPD",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2023-10-20",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Standard Nintendo first-party MSRP",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "2D Platformer",
+        "Co-op"
+      ],
+      "rating": 92,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Permanent first-party Nintendo Switch exclusive."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": true,
+          "tiers": [
+            "NSO Individual",
+            "NSO + Expansion Pack"
+          ],
+          "note": "NSO required for online co-op ghosts & standees; game sold separately"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-10",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Super Mario Bros. Wonder – Overview Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Super+Mario+Bros+Wonder+Trailer",
+        "details": "Supports up to 4-player local and NSO online co-op."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Exclusive to Nintendo platforms."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "super-mario-odyssey",
+      "title": "Super Mario Odyssey",
+      "coverImage": "assets/covers/super-mario-odyssey.jpg",
+      "shortDescription": "Globe-trotting 3D sandbox platformer where Mario teams up with Cappy to possess enemies and collect Power Moons across 17 kingdoms.",
+      "developer": "Nintendo EPD",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2017-10-27",
+      "releaseYear": 2017,
+      "pricing": {
+        "currentPrice": 39.99,
+        "originalPrice": 59.99,
+        "discountPercent": 33,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Seasonal Nintendo eShop sale snapshot",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "MAR10 Sale",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 39.99
+          }
+        ]
+      },
+      "genres": [
+        "3D Platformer",
+        "Sandbox"
+      ],
+      "rating": 97,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Permanent Nintendo Switch exclusive and highest-rated Switch platformer."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [
+            "NSO (Luigi's Balloon World)"
+          ],
+          "note": "Cloud saves & online leaderboards supported"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2017-10",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Super Mario Odyssey – Official Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Super+Mario+Odyssey+Trailer",
+        "details": "Remains a must-play Switch showcase."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Never ported outside Nintendo Switch."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "metroid-prime-remastered",
+      "title": "Metroid Prime Remastered",
+      "coverImage": "assets/covers/metroid-prime-remastered.jpg",
+      "shortDescription": "Retro Studios overhauls Samus Aran's iconic Tallon IV adventure with modern dual-stick controls and stunning rebuilt visuals.",
+      "developer": "Retro Studios",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2023-02-08",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 39.99,
+        "originalPrice": 39.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Budget $39.99 launch MSRP",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 39.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Metroidvania"
+      ],
+      "rating": 94,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Permanent Nintendo exclusive remaster."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in NSO catalog"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-02",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Metroid Prime Remastered – Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Metroid+Prime+Remastered+Trailer",
+        "details": "Ideal warm-up ahead of Metroid Prime 4: Beyond."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Exclusive to Nintendo Switch."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "xenoblade-chronicles-3",
+      "title": "Xenoblade Chronicles 3",
+      "coverImage": "assets/covers/xenoblade-chronicles-3.png",
+      "shortDescription": "Six soldiers from warring nations unite in Monolith Soft's sweeping 100-hour sci-fi JRPG across the vast world of Aionios.",
+      "developer": "Monolith Soft",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2022-07-29",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Future Redeemed Expansion Pass sold separately",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "JRPG",
+        "Action RPG"
+      ],
+      "rating": 89,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Developed by Nintendo subsidiary Monolith Soft exclusively for Switch."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in NSO"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2022-07",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Xenoblade Chronicles 3 – Official Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Xenoblade+Chronicles+3+Trailer",
+        "details": "Complete story trilogy capper with Future Redeemed DLC."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Exclusive to Nintendo Switch."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "mario-kart-8-deluxe",
+      "title": "Mario Kart 8 Deluxe",
+      "coverImage": "assets/covers/mario-kart-8-deluxe.jpg",
+      "shortDescription": "The definitive kart racer featuring 48 base tracks plus 48 remastered Booster Course Pass circuits included with NSO + Expansion Pack.",
+      "developer": "Nintendo EPD",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2017-04-28",
+      "releaseYear": 2017,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Booster Course Pass DLC ($24.99) included free with NSO + Expansion Pack",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Arcade Racing",
+        "Party"
+      ],
+      "rating": 92,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Permanent Nintendo Switch exclusive."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": true,
+          "tiers": [
+            "NSO + Expansion Pack"
+          ],
+          "note": "Booster Course Pass DLC (48 extra tracks) included with NSO + Expansion Pack; base game required"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2017-04",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Mario Kart 8 Deluxe – Booster Course Pass Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Mario+Kart+8+Deluxe+Trailer",
+        "details": "96 total courses with Expansion Pack."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Nintendo-only evergreen title."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "f-zero-99",
+      "title": "F-Zero 99",
+      "coverImage": "assets/covers/f-zero-99.png",
+      "shortDescription": "99-player high-speed futuristic battle royale racer exclusive to Nintendo Switch Online members.",
+      "developer": "Nintendo Software Technology",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2023-09-14",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 0,
+        "originalPrice": 0,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": false,
+        "priceNote": "Free exclusively with active Nintendo Switch Online membership",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 0
+          },
+          {
+            "label": "Snapshot",
+            "price": 0
+          }
+        ]
+      },
+      "genres": [
+        "Arcade Racing",
+        "Battle Royale"
+      ],
+      "rating": 81,
+      "availabilityStatus": "Included in NSO",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo NSO Exclusive",
+        "note": "Digital-only Nintendo Switch Online member exclusive."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": true,
+          "tiers": [
+            "NSO Individual",
+            "NSO + Expansion Pack"
+          ],
+          "note": "Full game included at no extra cost with any NSO tier"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-09",
+        "releaseStatus": "Live Events",
+        "preOrderAvailable": false,
+        "trailerTitle": "F-Zero 99 – Reveal Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=F-Zero+99+Switch+Trailer",
+        "details": "Regularly receives Mirror tracks and Grand Prix events."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Exclusive to Nintendo Switch Online."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "metroid-prime-4-beyond",
+      "title": "Metroid Prime 4: Beyond",
+      "coverImage": "assets/covers/metroid-prime-4-beyond.png",
+      "shortDescription": "Samus Aran returns in a brand-new first-person sci-fi adventure spanning mysterious alien worlds and deadly Space Pirate threats.",
+      "developer": "Retro Studios",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2025-11-14",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Estimated Switch MSRP",
+        "priceHistory": [
+          {
+            "label": "Announced",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Sci-Fi FPS"
+      ],
+      "rating": null,
+      "availabilityStatus": "Coming Soon",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "First-party Nintendo exclusive confirmed for Nintendo Switch."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not included"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "2025 Window",
+        "releaseMonth": "2025-11",
+        "releaseStatus": "Confirmed 2025 Release Window",
+        "preOrderAvailable": false,
+        "trailerTitle": "Metroid Prime 4: Beyond – Reveal Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Metroid+Prime+4+Beyond+Trailer",
+        "details": "Follows Samus Aran after the events on planet Viewros."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Nintendo-exclusive release."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "pokemon-legends-za",
+      "title": "Pokémon Legends: Z-A",
+      "coverImage": "assets/covers/pokemon-legends-za.png",
+      "shortDescription": "An ambitious Pokémon action-RPG set entirely within Lumiose City as humans and Pokémon reshape the urban landscape.",
+      "developer": "Game Freak",
+      "publisher": "Nintendo / The Pokémon Company",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2025-10-16",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Standard Switch MSRP",
+        "priceHistory": [
+          {
+            "label": "Announced",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Creature Collector"
+      ],
+      "rating": null,
+      "availabilityStatus": "Coming Soon",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "Exclusive to Nintendo platforms."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [
+            "NSO (Online Trading/Battles)"
+          ],
+          "note": "NSO expected for online features"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "Late 2025",
+        "releaseMonth": "2025-10",
+        "releaseStatus": "Confirmed Late 2025",
+        "preOrderAvailable": false,
+        "trailerTitle": "Pokémon Legends: Z-A – Gameplay Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Pokemon+Legends+Z-A+Trailer",
+        "details": "Features Mega Evolution's return and real-time battle mechanics."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Strictly exclusive to Nintendo systems."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "senua-hellblade-2",
+      "title": "Senua's Saga: Hellblade II",
+      "coverImage": "assets/covers/senua-hellblade-2.png",
+      "shortDescription": "Ninja Theory's visceral, photorealistic Viking Iceland journey through myth, psychosis, and brutal cinematic combat.",
+      "developer": "Ninja Theory",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2024-05-21",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 32.49,
+        "originalPrice": 49.99,
+        "discountPercent": 35,
+        "digitalAvailable": true,
+        "physicalAvailable": false,
+        "priceNote": "Digital-only release; included in Game Pass",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 49.99
+          },
+          {
+            "label": "Autumn Sale",
+            "price": 32.49
+          },
+          {
+            "label": "Snapshot",
+            "price": 32.49
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Narrative"
+      ],
+      "rating": 81,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Xbox Series X/S console exclusive; simultaneously available on Windows PC and Game Pass."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass",
+            "Game Pass Standard"
+          ],
+          "note": "Day-one Game Pass release"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-05",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Senua's Saga: Hellblade II – Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Hellblade+2+Launch+Trailer",
+        "details": "Unreal Engine 5 showcase for Xbox Series X/S."
+      },
+      "portingStatus": {
+        "status": "Xbox Console + PC Exclusive",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "No rival console port announced."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "avowed",
+      "title": "Avowed",
+      "coverImage": "assets/covers/avowed.jpg",
+      "shortDescription": "Obsidian's first-person fantasy RPG set in the Living Lands of Eora, blending dual-wielded magic, steel, and reactive choices.",
+      "developer": "Obsidian Entertainment",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2025-02-18",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Day-one on Game Pass Ultimate & PC Game Pass",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Fantasy"
+      ],
+      "rating": 80,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Console-exclusive to Xbox Series X/S alongside PC (Steam, Battle.net, Xbox App)."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass"
+          ],
+          "note": "Included day-one in Ultimate & PC Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2025-02",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Avowed – Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Avowed+Launch+Trailer",
+        "details": "Supports Xbox Play Anywhere cross-save."
+      },
+      "portingStatus": {
+        "status": "Xbox Console + PC Exclusive",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "Currently exclusive to Xbox ecosystem and PC."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "forza-motorsport",
+      "title": "Forza Motorsport",
+      "coverImage": "assets/covers/forza-motorsport.png",
+      "shortDescription": "Turn 10's next-gen track racing sim featuring real-time ray tracing on track, dynamic time-of-day, and Builders Cup career mode.",
+      "developer": "Turn 10 Studios",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2023-10-10",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 34.99,
+        "originalPrice": 69.99,
+        "discountPercent": 50,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "50% off standard price; included in Game Pass",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "2024 Sale",
+            "price": 34.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 34.99
+          }
+        ]
+      },
+      "genres": [
+        "Sim Racing",
+        "Motorsport"
+      ],
+      "rating": 84,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Built exclusively for Xbox Series X/S and PC (skipped Xbox One)."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Included across core console & PC Game Pass tiers"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-10",
+        "releaseStatus": "Live Monthly Updates",
+        "preOrderAvailable": false,
+        "trailerTitle": "Forza Motorsport – Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Forza+Motorsport+2023+Trailer",
+        "details": "Continues adding free circuits and career tours."
+      },
+      "portingStatus": {
+        "status": "Xbox Console + PC Exclusive",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "No rival console release announced."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "halo-infinite",
+      "title": "Halo Infinite",
+      "coverImage": "assets/covers/halo-infinite.png",
+      "shortDescription": "Master Chief explores the open-ring environments of Zeta Halo in campaign while free-to-play multiplayer delivers classic arena combat.",
+      "developer": "Halo Studios (343 Industries)",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "Xbox One",
+        "PC"
+      ],
+      "releaseDate": "2021-12-08",
+      "releaseYear": 2021,
+      "pricing": {
+        "currentPrice": 23.99,
+        "originalPrice": 59.99,
+        "discountPercent": 60,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Multiplayer is Free-to-Play; Campaign frequently discounted",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "2023 Sale",
+            "price": 23.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 23.99
+          }
+        ]
+      },
+      "genres": [
+        "First-Person Shooter",
+        "Sci-Fi"
+      ],
+      "rating": 87,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Flagship Xbox ecosystem title on Xbox consoles and PC."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Full Campaign included in Game Pass; Multiplayer is free for all"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2021-12",
+        "releaseStatus": "Ongoing Operations",
+        "preOrderAvailable": false,
+        "trailerTitle": "Halo Infinite – Campaign Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Halo+Infinite+Campaign+Trailer",
+        "details": "Halo Studios transitioning future titles to Unreal Engine 5."
+      },
+      "portingStatus": {
+        "status": "Xbox Ecosystem Exclusive",
+        "originalPlatform": "Xbox & PC",
+        "portedTo": [],
+        "details": "Remains on Xbox and PC; industry rumors persist around future franchise projects."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "south-of-midnight",
+      "title": "South of Midnight",
+      "coverImage": "assets/covers/south-of-midnight.jpg",
+      "shortDescription": "Compulsion Games crafts a macabre Deep South folklore action-adventure with handcrafted stop-motion-inspired animation.",
+      "developer": "Compulsion Games",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2025-04-08",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 39.99,
+        "originalPrice": 39.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": false,
+        "priceNote": "Mid-tier $39.99 MSRP + Day-One Game Pass",
+        "priceHistory": [
+          {
+            "label": "Pre-Order",
+            "price": 39.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Folklore"
+      ],
+      "rating": null,
+      "availabilityStatus": "Pre-Order Open",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Xbox Series X/S console exclusive launching alongside PC."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass"
+          ],
+          "note": "Confirmed Day-One Game Pass launch"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "April 8, 2025",
+        "releaseMonth": "2025-04",
+        "releaseStatus": "Confirmed Release Date",
+        "preOrderAvailable": true,
+        "trailerTitle": "South of Midnight – Story Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=South+of+Midnight+Story+Trailer",
+        "details": "Features Weaving magic and mythic Southern creatures."
+      },
+      "portingStatus": {
+        "status": "Xbox Console + PC Exclusive",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "Launching exclusively in the Xbox ecosystem and Steam."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "fable",
+      "title": "Fable",
+      "coverImage": "assets/covers/fable.png",
+      "shortDescription": "Playground Games reimagines Albion with British wit, moral choices, and lush next-gen fantasy combat.",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2026-03-01",
+      "releaseYear": 2026,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Expected standard MSRP + Day-One Game Pass",
+        "priceHistory": [
+          {
+            "label": "Projected",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Fantasy"
+      ],
+      "rating": null,
+      "availabilityStatus": "Coming Soon",
+      "exclusivity": {
+        "category": "xbox-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "Xbox Console Exclusive (Xbox + PC)",
+        "note": "Developed for Xbox Series X/S and PC; multiplatform status unconfirmed."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass"
+          ],
+          "note": "Confirmed Day-One Game Pass launch"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "2026 Window",
+        "releaseMonth": "2026-03",
+        "releaseStatus": "Rescheduled to 2026",
+        "preOrderAvailable": false,
+        "trailerTitle": "Fable – Official Gameplay Teaser",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Fable+Playground+Games+Trailer",
+        "details": "Delayed from 2025 to 2026 for extra development polish."
+      },
+      "portingStatus": {
+        "status": "Xbox Ecosystem Announced",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "Target platforms confirmed as Xbox Series X/S and PC."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "helldivers-2",
+      "title": "Helldivers 2",
+      "coverImage": "assets/covers/helldivers-2.jpg",
+      "shortDescription": "Chaotic squad-based third-person shooter where Helldivers spread Managed Democracy across galactic war fronts.",
+      "developer": "Arrowhead Game Studios",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2024-02-08",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 31.99,
+        "originalPrice": 39.99,
+        "discountPercent": 20,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Budget $39.99 MSRP with periodic 20% discounts",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 31.99
+          }
+        ]
+      },
+      "genres": [
+        "Third-Person Shooter",
+        "Co-op"
+      ],
+      "rating": 82,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "console-exclusive",
+        "type": "Ecosystem (Console + PC)",
+        "label": "PS5 Console Exclusive (+ PC)",
+        "note": "Sony's first simultaneous PS5 + PC live-service launch; exclusive to PS5 on consoles."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [
+            "PS Plus Essential (Online Required on PS5)"
+          ],
+          "note": "PS Plus required for PS5 online play; game sold separately"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-02",
+        "releaseStatus": "Live Galactic War",
+        "preOrderAvailable": false,
+        "trailerTitle": "Helldivers 2 – Omens of Tyranny Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Helldivers+2+Trailer",
+        "details": "Features ongoing Major Orders and Illuminate faction updates."
+      },
+      "portingStatus": {
+        "status": "PS5 + PC Simultaneous Release",
+        "originalPlatform": "PlayStation 5 & PC",
+        "portedTo": [],
+        "details": "No Xbox or Switch port announced."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "stalker-2",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "coverImage": "assets/covers/stalker-2.jpg",
+      "shortDescription": "Unforgiving open-world survival FPS inside the anomalous Chornobyl Exclusion Zone with A-Life 2.0 emergent encounters.",
+      "developer": "GSC Game World",
+      "publisher": "GSC Game World",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC"
+      ],
+      "releaseDate": "2024-11-20",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Included in Game Pass Ultimate & PC",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Survival FPS",
+        "Open World"
+      ],
+      "rating": 73,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "console-exclusive",
+        "type": "Timed",
+        "label": "Xbox Timed Console Exclusive (+ PC)",
+        "note": "Third-party title launched as an Xbox console timed exclusive alongside PC."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass"
+          ],
+          "note": "Included day-one in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-11",
+        "releaseStatus": "Post-Launch Patching & DLC Planned",
+        "preOrderAvailable": false,
+        "trailerTitle": "S.T.A.L.K.E.R. 2 – Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=STALKER+2+Launch+Trailer",
+        "details": "Two story expansions planned."
+      },
+      "portingStatus": {
+        "status": "Timed Xbox Console Exclusive",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [],
+        "details": "Third-party timed console exclusivity; no PS5 date confirmed."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "silent-hill-2",
+      "title": "Silent Hill 2",
+      "coverImage": "assets/covers/silent-hill-2.jpg",
+      "shortDescription": "Bloober Team's faithful psychological horror remake guiding James Sunderland through fog-shrouded Silent Hill.",
+      "developer": "Bloober Team",
+      "publisher": "Konami",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2024-10-08",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 48.99,
+        "originalPrice": 69.99,
+        "discountPercent": 30,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "30% off seasonal horror sale",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 48.99
+          }
+        ]
+      },
+      "genres": [
+        "Survival Horror",
+        "Psychological"
+      ],
+      "rating": 86,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "PS5 Timed Console Exclusive (+ PC)",
+        "note": "One-year PlayStation 5 console exclusivity alongside simultaneous PC release."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-10",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Silent Hill 2 – Story Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Silent+Hill+2+Remake+Trailer",
+        "details": "Console exclusivity window runs 12 months from Oct 2024."
+      },
+      "portingStatus": {
+        "status": "Timed Console Exclusive (1 Year)",
+        "originalPlatform": "PlayStation 5 & PC",
+        "portedTo": [],
+        "details": "Eligible for Xbox Series X/S after October 2025 exclusivity expiration."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "ff7-rebirth",
+      "title": "Final Fantasy VII Rebirth",
+      "coverImage": "assets/covers/ff7-rebirth.png",
+      "shortDescription": "Cloud and allies venture beyond Midgar across a sprawling open world in the critically acclaimed second chapter of the FFVII remake trilogy.",
+      "developer": "Square Enix",
+      "publisher": "Square Enix",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2024-02-29",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 48.99,
+        "originalPrice": 69.99,
+        "discountPercent": 30,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Discounted across PS5 & PC Steam/Epic",
+        "priceHistory": [
+          {
+            "label": "PS5 Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Launch",
+            "price": 48.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 48.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "JRPG"
+      ],
+      "rating": 92,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "Timed PS5 Exclusive -> PC Ported",
+        "note": "Launched exclusively on PS5 in Feb 2024; ported to PC in Jan 2025."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-02",
+        "releaseStatus": "PC Port Released (Jan 2025)",
+        "preOrderAvailable": false,
+        "trailerTitle": "Final Fantasy VII Rebirth – PC Features Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Final+Fantasy+VII+Rebirth+Trailer",
+        "details": "PS5 Pro Enhanced + Steam Deck Verified."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Jan 2025)",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Completed PS5 timed exclusivity; no Xbox version announced yet."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "indiana-jones-great-circle",
+      "title": "Indiana Jones and the Great Circle",
+      "coverImage": "assets/covers/indiana-jones-great-circle.jpg",
+      "shortDescription": "Step into Indy's fedora in a cinematic first-person globetrotting puzzle-brawler set between Raiders and The Last Crusade.",
+      "developer": "MachineGames",
+      "publisher": "Bethesda Softworks",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC",
+        "PlayStation 5"
+      ],
+      "releaseDate": "2024-12-09",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Included in Game Pass; PS5 port Spring 2025",
+        "priceHistory": [
+          {
+            "label": "Xbox/PC",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Stealth"
+      ],
+      "rating": 86,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "Timed Xbox/PC Exclusive -> PS5",
+        "note": "Launched Dec 2024 on Xbox Series X/S & PC with confirmed Spring 2025 PS5 release."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "PC Game Pass"
+          ],
+          "note": "Included day-one in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not included on PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "Spring 2025 (PS5 Port)",
+        "releaseMonth": "2025-04",
+        "releaseStatus": "PS5 Port Confirmed",
+        "preOrderAvailable": true,
+        "trailerTitle": "Indiana Jones and the Great Circle – Official Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Indiana+Jones+and+the+Great+Circle+Trailer",
+        "details": "The Order of Giants story DLC also planned."
+      },
+      "portingStatus": {
+        "status": "Timed Exclusive -> PS5 Port Announced",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [
+          "PlayStation 5"
+        ],
+        "details": "Xbox/PC launched Dec 2024; PS5 launches Spring 2025."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "death-stranding-2",
+      "title": "Death Stranding 2: On the Beach",
+      "coverImage": "assets/covers/death-stranding-2.jpg",
+      "shortDescription": "Hideo Kojima returns with Sam Porter Bridges and Fragile on a surreal mission beyond the UCA to save humanity from extinction.",
+      "developer": "Kojima Productions",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5"
+      ],
+      "releaseDate": "2025-06-26",
+      "releaseYear": 2025,
+      "pricing": {
+        "currentPrice": 69.99,
+        "originalPrice": 69.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Standard PS5 MSRP",
+        "priceHistory": [
+          {
+            "label": "Pre-Order",
+            "price": 69.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Sci-Fi"
+      ],
+      "rating": null,
+      "availabilityStatus": "Pre-Order Open",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "PS5 Timed Launch Exclusive",
+        "note": "Launching exclusively on PS5; Kojima Productions holds full IP rights for future multiplatform ports."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available at launch"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not included"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "June 2025",
+        "releaseMonth": "2025-06",
+        "releaseStatus": "Confirmed 2025 Release",
+        "preOrderAvailable": true,
+        "trailerTitle": "Death Stranding 2: On the Beach – State of Play Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Death+Stranding+2+On+the+Beach+Trailer",
+        "details": "Follows the pattern of the first game launching first on PlayStation."
+      },
+      "portingStatus": {
+        "status": "PS5 Launch Exclusive",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [],
+        "details": "Future PC/Xbox ports expected later given studio IP ownership."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "sea-of-thieves",
+      "title": "Sea of Thieves",
+      "coverImage": "assets/covers/sea-of-thieves.jpg",
+      "shortDescription": "Rare's shared-world pirate sandbox now lets Xbox, PC, and PS5 crews sail, plunder, and clash across the high seas together.",
+      "developer": "Rare",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "Xbox One",
+        "PC",
+        "PlayStation 5"
+      ],
+      "releaseDate": "2018-03-20",
+      "releaseYear": 2018,
+      "pricing": {
+        "currentPrice": 19.99,
+        "originalPrice": 39.99,
+        "discountPercent": 50,
+        "digitalAvailable": true,
+        "physicalAvailable": false,
+        "priceNote": "50% off across Xbox, Steam & PS5; included in Game Pass",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "PS5 Port",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 19.99
+          }
+        ]
+      },
+      "genres": [
+        "Co-op Adventure",
+        "Sandbox"
+      ],
+      "rating": 82,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Xbox Exclusive -> Now Multiplatform",
+        "note": "Originally Xbox/PC exclusive for 6 years; launched on PlayStation 5 on April 30, 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "Game Pass Core",
+            "PC Game Pass"
+          ],
+          "note": "Included across all Game Pass tiers"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [
+            "PS Plus Essential (Online Required on PS5)"
+          ],
+          "note": "Requires PS Plus for PS5 online play; game sold separately"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-04",
+        "releaseStatus": "Seasonal Live Service",
+        "preOrderAvailable": false,
+        "trailerTitle": "Sea of Thieves – PS5 Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Sea+of+Thieves+PS5+Trailer",
+        "details": "Supports full cross-play and cross-progression."
+      },
+      "portingStatus": {
+        "status": "Ported to PS5 (Apr 2024)",
+        "originalPlatform": "Xbox One & PC",
+        "portedTo": [
+          "PlayStation 5"
+        ],
+        "details": "Landmark Xbox first-party multiplatform expansion."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "hi-fi-rush",
+      "title": "Hi-Fi RUSH",
+      "coverImage": "assets/covers/hi-fi-rush.jpg",
+      "shortDescription": "Every punch, parry, and environmental hazard syncs to the rock soundtrack in this cel-shaded rhythm-action standout.",
+      "developer": "Tango Gameworks",
+      "publisher": "Bethesda Softworks / Krafton",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "PC",
+        "PlayStation 5"
+      ],
+      "releaseDate": "2023-01-25",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 17.99,
+        "originalPrice": 29.99,
+        "discountPercent": 40,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Limited Run physical + digital discounts",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 29.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 17.99
+          }
+        ]
+      },
+      "genres": [
+        "Rhythm Action",
+        "Hack & Slash"
+      ],
+      "rating": 87,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Xbox Exclusive -> Now Multiplatform",
+        "note": "Shadow-dropped on Xbox & PC in Jan 2023, then ported to PlayStation 5 in March 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Included in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Sold separately on PS Store"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-03",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Hi-Fi RUSH – PS5 Announcement Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Hi-Fi+Rush+PS5+Trailer",
+        "details": "Tango Gameworks continues under Krafton."
+      },
+      "portingStatus": {
+        "status": "Ported to PS5 (Mar 2024)",
+        "originalPlatform": "Xbox Series X/S & PC",
+        "portedTo": [
+          "PlayStation 5"
+        ],
+        "details": "Expanded from Xbox/PC exclusivity to PlayStation 5."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "pentiment",
+      "title": "Pentiment",
+      "coverImage": "assets/covers/pentiment.jpg",
+      "shortDescription": "Illuminated-manuscript murder mystery spanning 25 years in 16th-century Bavaria from Obsidian's Josh Sawyer.",
+      "developer": "Obsidian Entertainment",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "Xbox One",
+        "PC",
+        "PlayStation 5",
+        "PlayStation 4",
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2022-11-15",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 9.99,
+        "originalPrice": 19.99,
+        "discountPercent": 50,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "50% discount across all digital storefronts",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 19.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 9.99
+          }
+        ]
+      },
+      "genres": [
+        "Narrative Adventure",
+        "Mystery"
+      ],
+      "rating": 86,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Xbox Exclusive -> All Consoles",
+        "note": "Originally Xbox/PC exclusive; ported to PlayStation and Nintendo Switch in February 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Included in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in NSO"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-02",
+        "releaseStatus": "Released Everywhere",
+        "preOrderAvailable": false,
+        "trailerTitle": "Pentiment – Multiplatform Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Pentiment+Switch+PS5+Trailer",
+        "details": "Now playable across Xbox, PC, PlayStation, and Switch."
+      },
+      "portingStatus": {
+        "status": "Ported to PS5, PS4 & Switch (Feb 2024)",
+        "originalPlatform": "Xbox & PC",
+        "portedTo": [
+          "PlayStation 5",
+          "PlayStation 4",
+          "Nintendo Switch"
+        ],
+        "details": "First Obsidian Xbox title to launch on Nintendo Switch and PlayStation."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "forza-horizon-5",
+      "title": "Forza Horizon 5",
+      "coverImage": "assets/covers/forza-horizon-5.jpg",
+      "shortDescription": "Open-world Horizon Festival across vibrant Mexico with hundreds of cars, biomes, and cross-platform multiplayer.",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "Xbox One",
+        "PC",
+        "PlayStation 5"
+      ],
+      "releaseDate": "2021-11-09",
+      "releaseYear": 2021,
+      "pricing": {
+        "currentPrice": 29.99,
+        "originalPrice": 59.99,
+        "discountPercent": 50,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "50% off Xbox/PC; PS5 port Spring 2025",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "2024 Sale",
+            "price": 29.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 29.99
+          }
+        ]
+      },
+      "genres": [
+        "Open-World Racing",
+        "Arcade"
+      ],
+      "rating": 92,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Xbox Exclusive -> PS5 Announced",
+        "note": "Flagship Xbox/PC exclusive from 2021 expanding to PlayStation 5 in Spring 2025."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Included in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not included in PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "Spring 2025 (PS5 Port)",
+        "releaseMonth": "2025-04",
+        "releaseStatus": "PS5 Port Confirmed",
+        "preOrderAvailable": true,
+        "trailerTitle": "Forza Horizon 5 – Horizon Realms & PS5 Announcement",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Forza+Horizon+5+PS5+Trailer",
+        "details": "Panic Button co-developed the PS5 version with full cross-play."
+      },
+      "portingStatus": {
+        "status": "Porting to PS5 (Spring 2025)",
+        "originalPlatform": "Xbox & PC",
+        "portedTo": [
+          "PlayStation 5"
+        ],
+        "details": "Confirmed by Xbox Wire with cross-play across Xbox, PC, and PS5."
+      },
+      "featured": true,
+      "trending": true
+    },
+    {
+      "id": "god-of-war-ragnarok",
+      "title": "God of War Ragnarök",
+      "coverImage": "assets/covers/god-of-war-ragnarok.jpg",
+      "shortDescription": "Kratos and Atreus journey across the Nine Realms ahead of Fimbulwinter's end, complete with the free Valhalla roguelite expansion.",
+      "developer": "Santa Monica Studio",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PlayStation 4",
+        "PC"
+      ],
+      "releaseDate": "2022-11-09",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 49.99,
+        "originalPrice": 69.99,
+        "discountPercent": 29,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Includes Valhalla DLC free; PC port released Sept 2024",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Port",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 49.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Mythology"
+      ],
+      "rating": 94,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former PS Exclusive -> PC Ported",
+        "note": "Originally PlayStation exclusive for nearly 2 years; ported to PC in September 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": true,
+          "tiers": [
+            "PS Plus Extra",
+            "PS Plus Premium"
+          ],
+          "note": "Added to PS Plus Game Catalog (PS5/PS4)"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-09",
+        "releaseStatus": "PC Port Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "God of War Ragnarök – PC Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=God+of+War+Ragnarok+PC+Trailer",
+        "details": "Includes ultrawide and DLSS/FSR/XeSS support on PC."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Sept 2024)",
+        "originalPlatform": "PlayStation 5 & PS4",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Jetpack Interactive ported the PC release."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "horizon-forbidden-west",
+      "title": "Horizon Forbidden West",
+      "coverImage": "assets/covers/horizon-forbidden-west.jpg",
+      "shortDescription": "Aloy ventures west into lethal machine-filled frontiers and sunken ruins in Guerrilla's visually dazzling open-world sequel.",
+      "developer": "Guerrilla Games",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PlayStation 4",
+        "PC"
+      ],
+      "releaseDate": "2022-02-18",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 39.99,
+        "originalPrice": 59.99,
+        "discountPercent": 33,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Complete Edition includes Burning Shores DLC",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "Complete PC",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 39.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Open World"
+      ],
+      "rating": 88,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former PS Exclusive -> PC Ported",
+        "note": "Launched on PS4/PS5 in 2022; Complete Edition ported to PC by Nixxes in March 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Rotated out of Extra catalog; available to buy"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-03",
+        "releaseStatus": "Complete Edition Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Horizon Forbidden West – Complete Edition PC Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Horizon+Forbidden+West+PC+Trailer",
+        "details": "Burning Shores expansion included on PS5 & PC."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Mar 2024)",
+        "originalPlatform": "PlayStation 5 & PS4",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Ported by Nixxes Software."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "spider-man-2",
+      "title": "Marvel's Spider-Man 2",
+      "coverImage": "assets/covers/spider-man-2.jpg",
+      "shortDescription": "Peter Parker and Miles Morales swing across an expanded New York using Web Wings to confront Kraven and Venom.",
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2023-10-20",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 69.99,
+        "discountPercent": 14,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "PS5 MSRP $69.99 / PC launch MSRP $59.99",
+        "priceHistory": [
+          {
+            "label": "PS5 Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Launch",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Superhero"
+      ],
+      "rating": 90,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former PS5 Exclusive -> PC Ported",
+        "note": "PS5 exclusive for 15 months before launching on PC on January 30, 2025."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus catalog"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2025-01",
+        "releaseStatus": "PC Port Released (Jan 2025)",
+        "preOrderAvailable": false,
+        "trailerTitle": "Marvel's Spider-Man 2 – PC Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Spider-Man+2+PC+Launch+Trailer",
+        "details": "Supports ray-traced reflections and DualSense haptics on PC."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Jan 2025)",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Ported by Nixxes Software."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "monster-hunter-rise",
+      "title": "Monster Hunter Rise",
+      "coverImage": "assets/covers/monster-hunter-rise.jpg",
+      "shortDescription": "Wirebug verticality and Palamute companions transform Capcom's hunt-and-craft action RPG from Switch launch hit to multiplatform staple.",
+      "developer": "Capcom",
+      "publisher": "Capcom",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch",
+        "PC",
+        "PlayStation 5",
+        "PlayStation 4",
+        "Xbox Series X/S",
+        "Xbox One"
+      ],
+      "releaseDate": "2021-03-26",
+      "releaseYear": 2021,
+      "pricing": {
+        "currentPrice": 9.99,
+        "originalPrice": 39.99,
+        "discountPercent": 75,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Frequent 75% off across all platforms",
+        "priceHistory": [
+          {
+            "label": "Switch Launch",
+            "price": 59.99
+          },
+          {
+            "label": "2023 Port",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 9.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Co-op"
+      ],
+      "rating": 88,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Switch Timed Exclusive -> All Platforms",
+        "note": "Launched exclusively on Nintendo Switch in 2021 before expanding to PC (2022) and PS5/Xbox (2023)."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Rotated off Game Pass after 2023 run; buy on sale"
+        },
+        "psPlus": {
+          "available": true,
+          "tiers": [
+            "PS Plus Extra",
+            "PS Plus Premium"
+          ],
+          "note": "Included in PS Plus Game Catalog"
+        },
+        "nso": {
+          "available": true,
+          "tiers": [
+            "NSO Individual"
+          ],
+          "note": "NSO required for Switch online multiplayer"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-01",
+        "releaseStatus": "Complete Sunbreak Edition Available",
+        "preOrderAvailable": false,
+        "trailerTitle": "Monster Hunter Rise – Multiplatform Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Monster+Hunter+Rise+Trailer",
+        "details": "Sunbreak expansion available across all platforms."
+      },
+      "portingStatus": {
+        "status": "Ported to PC, PlayStation & Xbox",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [
+          "PC",
+          "PlayStation 5",
+          "PlayStation 4",
+          "Xbox Series X/S",
+          "Xbox One"
+        ],
+        "details": "Classic third-party timed exclusivity transition."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "stellar-blade",
+      "title": "Stellar Blade",
+      "coverImage": "assets/covers/stellar-blade.png",
+      "shortDescription": "High-precision parry-focused sci-fi action from Shift Up set on a devastated Earth overrun by Naytiba.",
+      "developer": "Shift Up",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2024-04-26",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 69.99,
+        "discountPercent": 14,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "PS5 + PC Complete release",
+        "priceHistory": [
+          {
+            "label": "PS5 Launch",
+            "price": 69.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Hack & Slash"
+      ],
+      "rating": 81,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "Timed PS5 Exclusive -> PC",
+        "note": "Launched as a PS5 exclusive in April 2024 with PC version confirmed for 2025."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [
+            "PS Plus Premium (Trial)"
+          ],
+          "note": "Game trial included in PS Plus Premium"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": true,
+        "expectedDate": "2025 (PC Release)",
+        "releaseMonth": "2025-06",
+        "releaseStatus": "PC Port Confirmed",
+        "preOrderAvailable": false,
+        "trailerTitle": "Stellar Blade – PC Announcement Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Stellar+Blade+Trailer",
+        "details": "Shift Up confirmed PC release window."
+      },
+      "portingStatus": {
+        "status": "PS5 Exclusive -> PC Confirmed",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Expanding from PS5 console exclusivity to PC."
+      },
+      "featured": false,
+      "trending": true
+    },
+    {
+      "id": "returnal",
+      "title": "Returnal",
+      "coverImage": "assets/covers/returnal.jpg",
+      "shortDescription": "Housemarque's relentless bullet-hell sci-fi roguelike trapped in an ever-shifting alien time loop on planet Atropos.",
+      "developer": "Housemarque",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2021-04-30",
+      "releaseYear": 2021,
+      "pricing": {
+        "currentPrice": 29.99,
+        "originalPrice": 69.99,
+        "discountPercent": 57,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Included in PS Plus Extra & Premium",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Port",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 29.99
+          }
+        ]
+      },
+      "genres": [
+        "Roguelike",
+        "Third-Person Shooter"
+      ],
+      "rating": 86,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former PS5 Exclusive -> PC Ported",
+        "note": "Originally a PS5 showcase exclusive; ported to PC in February 2023."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": true,
+          "tiers": [
+            "PS Plus Extra",
+            "PS Plus Premium"
+          ],
+          "note": "Included in PS Plus Game Catalog"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-02",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Returnal – PC Features Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Returnal+PS5+Trailer",
+        "details": "Includes Tower of Sisyphus endless mode and co-op."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Feb 2023)",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Ported by Climax Studios."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "pikmin-4",
+      "title": "Pikmin 4",
+      "coverImage": "assets/covers/pikmin-4.jpg",
+      "shortDescription": "Command adorable Pikmin squads and trusty rescue pup Oatchi in Nintendo's charming strategic miniature expedition.",
+      "developer": "Nintendo EPD",
+      "publisher": "Nintendo",
+      "primaryPlatform": "nintendo",
+      "supportedPlatforms": [
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2023-07-21",
+      "releaseYear": 2023,
+      "pricing": {
+        "currentPrice": 59.99,
+        "originalPrice": 59.99,
+        "discountPercent": 0,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "Free eShop demo available with save transfer",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 59.99
+          }
+        ]
+      },
+      "genres": [
+        "Strategy",
+        "Puzzle"
+      ],
+      "rating": 87,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "nintendo-exclusive",
+        "type": "Permanent",
+        "label": "Nintendo Permanent Exclusive",
+        "note": "First-party Nintendo Switch exclusive."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in NSO"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-07",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Pikmin 4 – Overview Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Pikmin+4+Trailer",
+        "details": "Features Dandori Battles and night expeditions."
+      },
+      "portingStatus": {
+        "status": "Permanent Nintendo Exclusive",
+        "originalPlatform": "Nintendo Switch",
+        "portedTo": [],
+        "details": "Exclusive to Nintendo Switch."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "grounded",
+      "title": "Grounded",
+      "coverImage": "assets/covers/grounded.jpg",
+      "shortDescription": "Shrunk to the size of an ant, survive backyard insect hazards and build miniature fortresses alone or in 4-player cross-play co-op.",
+      "developer": "Obsidian Entertainment",
+      "publisher": "Xbox Game Studios",
+      "primaryPlatform": "xbox",
+      "supportedPlatforms": [
+        "Xbox Series X/S",
+        "Xbox One",
+        "PC",
+        "PlayStation 5",
+        "PlayStation 4",
+        "Nintendo Switch"
+      ],
+      "releaseDate": "2022-09-27",
+      "releaseYear": 2022,
+      "pricing": {
+        "currentPrice": 19.99,
+        "originalPrice": 39.99,
+        "discountPercent": 50,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "50% off; included across Game Pass tiers",
+        "priceHistory": [
+          {
+            "label": "Launch",
+            "price": 39.99
+          },
+          {
+            "label": "All-Platform",
+            "price": 39.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 19.99
+          }
+        ]
+      },
+      "genres": [
+        "Survival",
+        "Co-op"
+      ],
+      "rating": 82,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former Xbox Exclusive -> All Consoles",
+        "note": "Originally Xbox/PC exclusive at 1.0 launch in 2022; ported to PlayStation and Nintendo Switch in April 2024."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": true,
+          "tiers": [
+            "Game Pass Ultimate",
+            "Game Pass Standard",
+            "PC Game Pass"
+          ],
+          "note": "Included in Game Pass"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Sold separately on PlayStation"
+        },
+        "nso": {
+          "available": true,
+          "tiers": [
+            "NSO Individual"
+          ],
+          "note": "NSO required for Switch online co-op; game sold separately"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2024-04",
+        "releaseStatus": "Fully Yoked Edition Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Grounded – Fully Yoked Multiplatform Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Grounded+Fully+Yoked+Trailer",
+        "details": "Full cross-play across Xbox, PC, PlayStation, and Switch."
+      },
+      "portingStatus": {
+        "status": "Ported to PS5, PS4 & Switch (Apr 2024)",
+        "originalPlatform": "Xbox & PC",
+        "portedTo": [
+          "PlayStation 5",
+          "PlayStation 4",
+          "Nintendo Switch"
+        ],
+        "details": "Part of Xbox's 2024 four-game multiplatform wave."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "ratchet-clank-rift-apart",
+      "title": "Ratchet & Clank: Rift Apart",
+      "coverImage": "assets/covers/ratchet-clank-rift-apart.png",
+      "shortDescription": "Dimension-hopping action showcasing instant SSD portal transitions alongside Rivet and Kit.",
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2021-06-11",
+      "releaseYear": 2021,
+      "pricing": {
+        "currentPrice": 29.99,
+        "originalPrice": 69.99,
+        "discountPercent": 57,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "57% off; included in PS Plus Extra & Premium",
+        "priceHistory": [
+          {
+            "label": "PS5 Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Port",
+            "price": 59.99
+          },
+          {
+            "label": "Snapshot",
+            "price": 29.99
+          }
+        ]
+      },
+      "genres": [
+        "Action-Adventure",
+        "Third-Person Shooter"
+      ],
+      "rating": 88,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "previously-exclusive",
+        "type": "Former Exclusive (Multiplatform)",
+        "label": "Former PS5 Exclusive -> PC Ported",
+        "note": "Originally a flagship PS5 exclusive; ported to PC by Nixxes in July 2023."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": true,
+          "tiers": [
+            "PS Plus Extra",
+            "PS Plus Premium"
+          ],
+          "note": "Included in PS Plus Game Catalog"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2023-07",
+        "releaseStatus": "Released",
+        "preOrderAvailable": false,
+        "trailerTitle": "Ratchet & Clank: Rift Apart – PC Launch Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Ratchet+and+Clank+Rift+Apart+Trailer",
+        "details": "Supports DirectStorage on PC."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Jul 2023)",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Remains exclusive to PS5 among consoles."
+      },
+      "featured": false,
+      "trending": false
+    },
+    {
+      "id": "rise-of-the-ronin",
+      "title": "Rise of the Ronin",
+      "coverImage": "assets/covers/rise-of-the-ronin.jpg",
+      "shortDescription": "Team NINJA's open-world Bakumatsu samurai RPG balancing faction alliances, grappling hooks, and razor-sharp blade stances.",
+      "developer": "Team NINJA",
+      "publisher": "Sony Interactive Entertainment / Koei Tecmo",
+      "primaryPlatform": "playstation",
+      "supportedPlatforms": [
+        "PlayStation 5",
+        "PC"
+      ],
+      "releaseDate": "2024-03-22",
+      "releaseYear": 2024,
+      "pricing": {
+        "currentPrice": 49.99,
+        "originalPrice": 69.99,
+        "discountPercent": 29,
+        "digitalAvailable": true,
+        "physicalAvailable": true,
+        "priceNote": "PC Edition $49.99 MSRP (Mar 2025)",
+        "priceHistory": [
+          {
+            "label": "PS5 Launch",
+            "price": 69.99
+          },
+          {
+            "label": "PC Port",
+            "price": 49.99
+          }
+        ]
+      },
+      "genres": [
+        "Action RPG",
+        "Open World"
+      ],
+      "rating": 76,
+      "availabilityStatus": "Available Now",
+      "exclusivity": {
+        "category": "timed-exclusive",
+        "type": "Timed",
+        "label": "Timed PS5 Exclusive -> PC Ported",
+        "note": "Launched as a PS5 exclusive in March 2024; ported to PC in March 2025."
+      },
+      "subscriptions": {
+        "gamePass": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        },
+        "psPlus": {
+          "available": false,
+          "tiers": [],
+          "note": "Not in PS Plus"
+        },
+        "nso": {
+          "available": false,
+          "tiers": [],
+          "note": "Not available"
+        }
+      },
+      "upcomingInfo": {
+        "isUpcoming": false,
+        "expectedDate": "Released",
+        "releaseMonth": "2025-03",
+        "releaseStatus": "PC Port Released (Mar 2025)",
+        "preOrderAvailable": false,
+        "trailerTitle": "Rise of the Ronin – PC Features Trailer",
+        "trailerUrl": "https://www.youtube.com/results?search_query=Rise+of+the+Ronin+PC+Trailer",
+        "details": "Includes 8K, 120fps, and ultrawide support on PC."
+      },
+      "portingStatus": {
+        "status": "Ported to PC (Mar 2025)",
+        "originalPlatform": "PlayStation 5",
+        "portedTo": [
+          "PC"
+        ],
+        "details": "Console exclusivity remains with PS5."
+      },
+      "featured": false,
+      "trending": false
+    }
+  ]
+}
